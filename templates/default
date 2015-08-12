@@ -11,6 +11,7 @@ case $1 in
 
     # git
     # git init
+    # echo ".brofile" >> .gitignore
 
     # for node
     #   npm init
