@@ -12,41 +12,26 @@ case $task in
     # Commands here are executed only during project creation.
     # 'bro create <project>' executes commands here.
 
-    # git
-    # git init
-    # echo ".brofile" >> .gitignore
+    # for git
+    # $ git init
+    # $ echo ".brofile" >> .gitignore
 
     # for node
-    #   npm init
+    # $ npm init
 
     # for python
-    #   virtulenv .env
-
-    # boot project
-    bro boot
-    ;;
-  boot)
-    # Edit this section to launch necessary tools for a project.
-    # Commands here are the first to be executed during project startup.
-    # 'bro [project] boot' executes commands here.
-
-    bro default
-
-    # launch necessary tools
-    # subl &
-    # firefox &
-    # nemo &
+    # $ virtulenv .env
     ;;
   default)
     # Edit this section to set appropriate environment for the project."
-    # Commands here are to be executed for every new terminals.
-    # 'bro [project] default' executes commands here.
+    # OR use this section to start tmux session
+    # 'bro <project> [default]' executes commands here.
 
     # for node
-    #   nvm use v0.10.38
+    # $ nvm use v0.10.38
 
     # for python
-    #   source .env/bin/activate
+    # $ source .env/bin/activate
     ;;
   *)
     bro_task_usage
